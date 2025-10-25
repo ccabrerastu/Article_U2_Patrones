@@ -1,6 +1,6 @@
 # Service Layer Pattern Example (Python)
 
-Este ejemplo demuestra el patrón **Service Layer** en un sistema de compras.
+Este ejemplo demuestra el patrón **Service Layerr** en un sistema de compras.
 
 ## Estructura
 - `models.py` → Entidades de negocio (Product)
